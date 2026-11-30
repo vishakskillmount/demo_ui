@@ -1,0 +1,5 @@
+# Netlify settings for this app.
+[build]
+  base = "lms-spotlight/"
+  command = "npm run build"
+  publish = "dist/"

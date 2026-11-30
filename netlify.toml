@@ -1,5 +1,5 @@
-# Netlify build settings for this repo: build and publish the React app in lms-black-theme/.
+# Netlify build settings on the "spotlight" branch: build and publish the app in lms-spotlight/.
 [build]
-  base = "lms-black-theme/"
+  base = "lms-spotlight/"
   command = "npm run build"
   publish = "dist/"
